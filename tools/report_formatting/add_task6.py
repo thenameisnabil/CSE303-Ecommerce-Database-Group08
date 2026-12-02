@@ -186,7 +186,8 @@ for label, value in [
     ("Back end: ", "PHP 8 with PDO (PHP Data Objects) for database access"),
     ("Database: ", "MySQL (ecommerce_db), run with XAMPP"),
     ("Front end: ", "HTML and CSS (no framework)"),
-    ("Web server: ", "PHP built-in server (php -S localhost:8000 -t app) or Apache in XAMPP"),
+    ("Web server: ", "Apache in XAMPP (the PHP built-in server also works)"),
+    ("Database tool: ", "phpMyAdmin in XAMPP, to import the SQL script and view the tables"),
 ]:
     rich([(label, True), (value, False)], indent=0.25, space_after=2)
 
@@ -247,10 +248,14 @@ for label, value in [
 
 heading("How to run")
 for step in [
-    "1. Start MySQL from the XAMPP Control Panel.",
-    "2. Import database/01_schema_and_data.sql (creates ecommerce_db with all tables, data, triggers and APP_USER).",
-    "3. Run: php -S localhost:8000 -t app, then open http://localhost:8000 in a browser.",
-    "4. Register an account, log in, and manage products.",
+    "1. Start Apache and MySQL from the XAMPP Control Panel.",
+    "2. In phpMyAdmin (http://localhost/phpmyadmin), import database/01_schema_and_data.sql. It creates "
+    "ecommerce_db with all tables, data, triggers and APP_USER.",
+    "3. Place the app folder in C:\\xampp\\htdocs as ecommerce.",
+    "4. Open http://localhost/ecommerce in a browser (add Apache's port if it is not 80, for example "
+    "http://localhost:3000/ecommerce).",
+    "5. Register an account, log in, and manage products. New accounts appear in the APP_USER table in "
+    "phpMyAdmin, with hashed passwords.",
 ]:
     para(step, indent=0.25, space_after=2)
 

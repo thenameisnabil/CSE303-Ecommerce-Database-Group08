@@ -49,20 +49,25 @@ tools/er_diagram/           ER diagram (Chen notation, with attribute domains) a
 
 Requirements: [XAMPP](https://www.apachefriends.org/) (PHP 8 + MariaDB) or any PHP 8 with MySQL 8.
 
-1. Start **MySQL** from the XAMPP Control Panel.
-2. Create the database (this also creates the `APP_USER` table):
+1. Start **Apache** and **MySQL** from the XAMPP Control Panel.
+2. Create the database (this also creates the `APP_USER` table): in phpMyAdmin
+   (<http://localhost/phpmyadmin>) import `database/01_schema_and_data.sql`, then `02_user_access.sql`.
+   Or from a terminal:
    ```
    C:\xampp\mysql\bin\mysql.exe -u root < database\01_schema_and_data.sql
    C:\xampp\mysql\bin\mysql.exe -u root < database\02_user_access.sql
    ```
-   Or import the files in phpMyAdmin.
-3. Start the app:
+3. Put the app in XAMPP's web folder, either by copying `app` to `C:\xampp\htdocs\ecommerce`, or
+   (keeping one copy of the code) by linking it, in PowerShell:
    ```
-   C:\xampp\php\php.exe -S localhost:8000 -t app
+   New-Item -ItemType Junction -Path C:\xampp\htdocs\ecommerce -Target <path-to-repo>\app
    ```
-   Then open <http://localhost:8000>.
-   (Alternatively copy the `app` folder into `C:\xampp\htdocs\ecommerce` and open <http://localhost/ecommerce>.)
-4. Click **Register** to create an account, then log in.
+4. Open <http://localhost/ecommerce>. If Apache uses another port (check `Listen` in
+   `C:\xampp\apache\conf\httpd.conf`), add it, e.g. <http://localhost:3000/ecommerce>.
+5. Click **Register** to create an account, then log in.
+
+Without Apache, PHP's built-in server also works: `C:\xampp\php\php.exe -S localhost:8000 -t app`,
+then open <http://localhost:8000>.
 
 The connection uses `root` with no password by default (XAMPP's default). To use other settings, set the environment variables `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER` and `DB_PASS`, or edit [`app/includes/config.php`](app/includes/config.php).
 
