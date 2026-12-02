@@ -28,6 +28,33 @@ doc = docx.Document(str(SRC))
 body = doc.element.body
 
 
+# ---------------------------------------------------------------- new ER diagram + legend
+def replace_image(old_partname, png_path, width_in):
+    """Swap the picture stored at old_partname and resize its frame to the new aspect ratio."""
+    from PIL import Image
+    w_px, h_px = Image.open(png_path).size
+    cx = int(width_in * 914400)
+    cy = int(cx * h_px / w_px)
+    for blip in body.iter(qn("a:blip")):
+        part = doc.part.related_parts[blip.get(qn("r:embed"))]
+        if str(part.partname) != old_partname:
+            continue
+        part._blob = Path(png_path).read_bytes()
+        for anc in blip.iterancestors():
+            if anc.tag == qn("wp:inline"):
+                anc.find(qn("wp:extent")).set("cx", str(cx)); anc.find(qn("wp:extent")).set("cy", str(cy))
+                break
+        for ext in blip.getparent().getparent().iter(qn("a:ext")):
+            ext.set("cx", str(cx)); ext.set("cy", str(cy))
+        return True
+    return False
+
+
+ER = ROOT / "tools" / "er_diagram"
+assert replace_image("/word/media/image6.png", ER / "er_diagram.png", 6.2), "ER diagram image not found"
+assert replace_image("/word/media/image4.png", ER / "er_legend.png", 6.2), "legend image not found"
+
+
 def text_of(el):
     return "".join(t.text or "" for t in el.iter(qn("w:t")))
 

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="300" viewBox="0 0 1700 300" font-family="Arial, Helvetica, sans-serif">
+<rect width="1700" height="300" fill="#fff"/>
+<rect x="40" y="32" width="170" height="56" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<text x="125" y="67" font-size="20" font-weight="bold" text-anchor="middle">ENTITY</text>
+<text x="125" y="120" font-size="19" text-anchor="middle">Entity</text>
+<rect x="250" y="32" width="170" height="56" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="257" y="39" width="156" height="42" fill="none" stroke="#000" stroke-width="2"/>
+<text x="335" y="67" font-size="20" font-weight="bold" text-anchor="middle">WEAK</text>
+<text x="335" y="120" font-size="19" text-anchor="middle">Weak entity</text>
+<polygon points="545,22 630,60 545,98 460,60" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<text x="545" y="120" font-size="19" text-anchor="middle">Relationship</text>
+<polygon points="775,22 860,60 775,98 690,60" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<polygon points="775,31 842,60 775,89 708,60" fill="none" stroke="#000" stroke-width="2"/>
+<text x="775" y="120" font-size="19" text-anchor="middle">Identifying relationship</text>
+<ellipse cx="1000" cy="60" rx="95" ry="30" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="1000" y="67" font-size="20" font-weight="bold" text-anchor="middle">Attribute</text>
+<text x="1000" y="120" font-size="19" text-anchor="middle">Attribute (name + domain)</text>
+<ellipse cx="1230" cy="60" rx="95" ry="30" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="1230" y="67" font-size="20" font-weight="bold" text-anchor="middle" text-decoration="underline">Key_Attr</text>
+<text x="1230" y="120" font-size="19" text-anchor="middle">Primary key</text>
+<ellipse cx="1460" cy="60" rx="105" ry="30" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="1460" y="67" font-size="20" font-weight="bold" text-anchor="middle">Partial_Key</text>
+<line x1="1398" y1="71" x2="1522" y2="71" stroke="#000" stroke-width="1.6" stroke-dasharray="5,4"/>
+<text x="1460" y="120" font-size="19" text-anchor="middle">Partial key (weak entity)</text>
+<ellipse cx="130" cy="210" rx="95" ry="30" fill="#fff" stroke="#000" stroke-width="2" stroke-dasharray="8,5"/>
+<text x="130" y="217" font-size="20" font-weight="bold" text-anchor="middle">Derived</text>
+<text x="130" y="270" font-size="19" text-anchor="middle">Derived attribute</text>
+<ellipse cx="360" cy="210" rx="105" ry="30" fill="#fff" stroke="#000" stroke-width="2"/>
+<ellipse cx="360" cy="210" rx="98" ry="23" fill="none" stroke="#000" stroke-width="2"/>
+<text x="360" y="217" font-size="20" font-weight="bold" text-anchor="middle">Multivalued</text>
+<text x="360" y="270" font-size="19" text-anchor="middle">Multivalued attribute</text>
+<ellipse cx="590" cy="198" rx="90" ry="26" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="590" y="205" font-size="20" font-weight="bold" text-anchor="middle">Composite</text>
+<line x1="545" y1="220" x2="520" y2="245" stroke="#000" stroke-width="2"/><line x1="635" y1="220" x2="660" y2="245" stroke="#000" stroke-width="2"/>
+<text x="590" y="270" font-size="19" text-anchor="middle">Composite attribute</text>
+<line x1="790" y1="205" x2="960" y2="205" stroke="#000" stroke-width="2"/><line x1="790" y1="213" x2="960" y2="213" stroke="#000" stroke-width="2"/>
+<text x="875" y="270" font-size="19" text-anchor="middle">Total participation</text>
+<line x1="1030" y1="210" x2="1200" y2="210" stroke="#000" stroke-width="2"/>
+<text x="1115" y="270" font-size="19" text-anchor="middle">Partial participation</text>
+<text x="1450" y="200" font-size="21" font-weight="bold" text-anchor="middle">1 / N / M = cardinality</text>
+<text x="1450" y="235" font-size="19" font-style="italic" text-anchor="middle">italic text on a line = role</text>
+</svg>

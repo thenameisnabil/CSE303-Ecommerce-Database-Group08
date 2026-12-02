@@ -42,6 +42,7 @@ app/
   includes/            config, DB connection, session/auth helpers, page header/footer
 database/              SQL scripts (see table above)
 tools/take_screenshots.py   regenerates the screenshots automatically
+tools/er_diagram/           ER diagram (Chen notation, with attribute domains) as SVG/PNG
 ```
 
 ## How to run
