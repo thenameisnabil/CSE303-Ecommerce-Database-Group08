@@ -20,7 +20,9 @@ Done:
 - GitHub: public repo https://github.com/thenameisnabil/CSE303-Ecommerce-Database-Group08 (branch `main`, pushed). `report/` is git-ignored (submitted separately). Pushing needs the user's GitHub sign-in (Git Credential Manager), so run `git push` in the user's terminal tab.
 - **Final report**: `report/Section01_Group08_Final_Report.docx` (+ .pdf, 53 pages) = formatted Tasks 1–5 + ORDER BY added to queries (f)/(g) + Task 6 section (description, GitHub link, APP_USER table, features, security, how to run, Figures 6.1–6.16). Built by `tools/report_formatting/add_task6.py` from the `_formatted.docx`; re-run it to rebuild, then export PDF with Word.
 
-Remaining (optional report fixes found in review): trigger (a) doesn't decrement stock / update `ORDERS.Total_Amount` (explain or add a trigger); ER diagram has overlapping labels/lines and shows no attribute domains (task asks for domains); Task 4 UNF table's Product_ID vs Products_Ordered meaning is unclear.
+- ER diagram redrawn (2026-12-03): `tools/er_diagram/er_diagram.py` draws it as SVG with every attribute's domain, checks for overlaps ("0 problems"), and renders `er_diagram.png` + `er_legend.png`. `add_task6.py` swaps them into the report (word/media/image6.png and image4.png).
+
+Not changed on purpose: Task 1 table column widths (it is one big template table shared with Tasks 2–3; widening would move the template's marks boxes). Viva talking points: trigger (a) only checks stock (it doesn't decrement stock or update `ORDERS.Total_Amount`); the Task 4 UNF sample's Product_ID vs Products_Ordered meaning.
 
 ## Environment
 - XAMPP at `C:\xampp` (PHP 8.0 at `C:\xampp\php\php.exe`, MariaDB service `mysql`, root with no password). Apache/phpMyAdmin not running.
